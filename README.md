@@ -44,4 +44,4 @@ This challenge taught me how to create a CSS Grid layout with columns and rows o
 
 ## Author
 
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
+- Frontend Mentor - [@ry-cr8](https://www.frontendmentor.io/profile/ry-cr8)
