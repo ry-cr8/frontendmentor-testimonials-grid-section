@@ -57,6 +57,19 @@ article {
   box-shadow: 40px 50px 25px 2px hsla(263, 10%, 75%, 0.735);
 }
 
+.profile-text-dark {
+  color: hsl(224, 10%, 45%);
+}
+
+.name-dark {
+  font-weight: 600;
+}
+
+.graduate-text {
+  font-weight: 500;
+  font-size: 11px;
+}
+
 .quote-light {
   color: hsl(0, 0%, 81%);
   font-size: 13px;
@@ -64,9 +77,10 @@ article {
 }
 
 .quote-dark {
-  color: hsl(224, 10%, 45%);
+  color: hsl(217, 19%, 35%);
   font-size: 13px;
   margin-right: 10px;
+  font-weight: 500;
 }
 
 .feedback-text {
@@ -75,15 +89,54 @@ article {
   font-weight: 500;
 }
 
+.feedback-textf {
+  margin: 1em 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: hsl(217, 19%, 35%);
+}
+
+.feedback-text-jeanette {
+  margin: 1em 0;
+  margin-right: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  color: hsl(217, 19%, 35%);
+}
+
+.name-patrick {
+  font-weight: 600;
+}
+
 .feedback-text-patrick {
   margin: 1em 0;
   font-size: 20px;
   font-weight: 500;
 }
 
+.name-jonathan {
+  color: hsl(214, 17%, 92%);
+  font-weight: 500;
+}
+
+.name-daniel {
+  font-weight: 500;
+}
+
+.graduate-text-jonathan,
+.graduate-text-daniel {
+  color: hsl(214, 17%, 92%);
+  font-weight: 500;
+  font-size: 11px;
+}
+
 .testimonial1 {
   background-color: hsl(263, 55%, 52%);
   color: white;
+  background-image: url(images/bg-pattern-quotation.svg);
+  background-repeat: no-repeat;
+  background-position: 375px 0;
+  background-size: 102px 112px;
 }
 
 .testimonial2 {
@@ -93,7 +146,6 @@ article {
 
 .testimonial3 {
   background-color: hsl(0, 0%, 100%);
-  color: hsl(224, 10%, 45%);
 }
 
 .testimonial4 {
@@ -103,7 +155,6 @@ article {
 
 .testimonial5 {
   background-color: hsl(0, 0%, 100%);
-  color: hsl(224, 10%, 45%);
 }
 
 .attribution {
