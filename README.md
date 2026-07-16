@@ -27,8 +27,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://www.frontendmentor.io/solutions/responsive-testimonials-grid-with-css-grid-EX3b45Q3qX)
-- Live Site URL: [Add live site URL here](https://ry-cr8.github.io/frontendmentor-testimonials-grid-section/)
+- Solution URL: [Solution](https://www.frontendmentor.io/solutions/responsive-testimonials-grid-with-css-grid-EX3b45Q3qX)
+- Live Site URL: [Live Site](https://ry-cr8.github.io/frontendmentor-testimonials-grid-section/)
 
 ## My process
 
